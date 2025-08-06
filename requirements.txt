@@ -1,0 +1,13 @@
+# Core LangGraph Studio Multi-Agent package
+langgraph-studio-multi-agent
+
+# Common LangChain and AWS Bedrock dependencies
+langchain
+boto3
+botocore
+pydantic
+tqdm
+python-dotenv
+
+# Ensure Python version is >=3.11
+# If you're on 3.10, this may still cause issues
